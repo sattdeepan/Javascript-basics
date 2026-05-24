@@ -1,0 +1,7 @@
+											C                      JavaScript
+Compilation type'									AOT 		|       Just in Time compilation
+Runtime environment									No runtime env 		|     Javascript engine(Virtual runtime environment)
+Storage classes(Primitive(int,float,char), Non-primitive (Arrays, String,Struct))       int,float..		|   let(mutable),const(immutable), var(hoisted) 
+Conditionals    									if,else,switch 		| if,else,switch('===', '!==')
+Loops(Iterators)									for,while,do-while 		| for, while, do while, for..of, for..in
+Functions       									 sizeof,log, main(), open  | keys(), value()... 
